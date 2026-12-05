@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["SV2HP39YGV.com.fallowdeer.quest"],
+        "components": [
+          { "/": "/log", "comment": "A meal handed over by a chat opens Quest's form" },
+          { "/": "/log/*", "comment": "The same with a trailing path" },
+          { "/": "/scan", "comment": "Opens the barcode scanner" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open in Quest</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; background: #F7F5F0; color: #1F1D1A; margin: 0; padding: 48px 24px; text-align: center; }
+  a.button { display: inline-block; margin-top: 24px; padding: 16px 28px; border-radius: 22px; background: #3F4F9E; color: #fff; text-decoration: none; font-weight: 600; font-size: 18px; }
+  p { color: #6B675F; }
+</style>
+</head>
+<body>
+<h1>Quest</h1>
+<p>The meal did not open in the app by itself. Tap to hand it over.</p>
+<a id="open" class="button" href="quest://log">Open in Quest</a>
+<script>
+  // Carries the link's query over to the app's own scheme.
+  var query = window.location.search;
+  document.getElementById("open").href = "quest://log" + query;
+  window.location.href = "quest://log" + query;
+</script>
+</body>
+</html>
